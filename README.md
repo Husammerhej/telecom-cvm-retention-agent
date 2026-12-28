@@ -6,7 +6,8 @@ An end-to-end Customer Value Management (CVM) prototype that combines churn scor
 - **Logistic Regression (Baseline):** ROC-AUC `0.7368` | PR-AUC `0.4240`
 - **XGBoost:** ROC-AUC `0.7180` | PR-AUC `0.3839`
 - **Commercial Concentration:** Top 20% of scored subscribers account for **45.26%** of total `Revenue at Risk`.
-
+## Dashboard Preview
+![AI Agent & HITL Approvals Dashboard](assets/hitl-ui.png)
 ## Architecture
 1. `generate_data.py`: Generates synthetic telecom subscriber profiles (`arpu_usd`, `usage_drop_pct`, `complaints_last_90d`, `tenure_months`, `plan_type`).
 2. `train_model.py`: Compares Logistic Regression vs. XGBoost, computes `revenue_at_risk_usd`, maps retention offers, and extracts top risk drivers (SHAP when available).

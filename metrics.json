@@ -1,0 +1,7 @@
+{
+  "baseline_roc_auc": 0.7368,
+  "xgb_roc_auc": 0.718,
+  "xgb_pr_auc": 0.3839,
+  "top_20_pct_revenue_at_risk_share": 0.4526,
+  "shap_enabled": true
+}
